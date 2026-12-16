@@ -1,0 +1,24 @@
+{
+  "name": "skillstats",
+  "owner": {
+    "name": "nsijwali",
+    "url": "https://github.com/nsijwali"
+  },
+  "metadata": {
+    "description": "Marketplace for the skillstats plugin."
+  },
+  "plugins": [
+    {
+      "name": "skillstats",
+      "description": "See which Claude Code skills you actually use, which never fire, and why. Reads your local history; nothing is uploaded.",
+      "version": "0.1.0",
+      "source": "./",
+      "category": "productivity",
+      "author": {
+        "name": "nsijwali",
+        "url": "https://github.com/nsijwali"
+      },
+      "homepage": "https://github.com/nsijwali/skillstats"
+    }
+  ]
+}

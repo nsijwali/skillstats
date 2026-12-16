@@ -1,0 +1,18 @@
+{
+  "name": "skillstats",
+  "version": "0.1.0",
+  "description": "See which Claude Code skills you actually use, which never fire, and why. Reads your local history; nothing is uploaded.",
+  "author": {
+    "name": "nsijwali",
+    "url": "https://github.com/nsijwali"
+  },
+  "homepage": "https://github.com/nsijwali/skillstats",
+  "repository": "https://github.com/nsijwali/skillstats",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "analytics",
+    "usage",
+    "claude-code"
+  ]
+}
